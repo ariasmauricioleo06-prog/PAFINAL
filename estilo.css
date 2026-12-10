@@ -1,0 +1,25 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.carrusel-img {
+  height: 420px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carrusel-img {
+    height: 250px;
+  }
+}
+
+.foto-card {
+  height: 200px;
+  object-fit: cover;
+}
+
+.foto-equipo {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+}
